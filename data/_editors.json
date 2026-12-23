@@ -1,27 +1,12 @@
 [
     {
         "role": "owner",
-        "name": "SFEXTI",
-        "link": "https://www.youtube.com/@EPSILONOMEGA5"
-    },
-    {
-        "role": "owner",
-        "name": "Niko",
+        "name": "nikole",
         "link": "https://www.youtube.com/@nettniko"
     },
     {
-        "role": "owner",
-        "name": "n3ttniko",
-        "link": "https://www.youtube.com/@n3ttniko"
-    },
-    {
-        "role": "owner",
-        "name": "lucasestoes",
-        "link": "https://www.youtube.com/@lukeisbes5778"
-    },
-    {
-        "role": "owner",
-        "name": "Zzoey",
+        "role": "admin",
+        "name": "Nyx",
         "link": "https://www.youtube.com/@GDzoey"
     }
 ]
