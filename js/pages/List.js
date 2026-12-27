@@ -119,7 +119,7 @@ export default {
                         Achieved the record without using hacks (however, any FPS is allowed)
                     </p>
                     <p>
-                        Clicks are required for levels in the top 100
+                        Clicks are required for all levels
                     </p>
                     <p>
                         Achieved the record on the level that is listed on the site - please check the level ID before you submit a record
@@ -141,9 +141,6 @@ export default {
                     </p>
                     <p>
                         Levels cannot be buffdated or receive updates that significantly alter the gameplay.
-                    </p>
-                    <p>
-                    Records achieved on 2.1 are not allowed. Only records on 2.2 will be accepted.
                     </p>
                 </div>
             </div>
