@@ -1,0 +1,19 @@
+{
+    "id": 2279,
+    "name": "Google",
+    "author": "Nyx",
+    "creators": [],
+    "verifier": "Willow",
+    "verification": "https://youtu.be/zXRtku3g4Ic",
+    "percentToQualify": 100,
+    "difficulty": "Hard Demon",
+    "pplacement": "10",
+    "records": [
+      {
+            "user": "nikole",
+            "link": "https://youtu.be/uqR5d3zFHYg",
+            "percent": 100,
+            "hz": 144
+        }
+    ]
+}
